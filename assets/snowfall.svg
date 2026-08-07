@@ -1,230 +1,237 @@
-<svg width="1200" height="200" viewBox="0 0 1200 200" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="skyBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#031A2B"/>
-      <stop offset="55%" stop-color="#053955"/>
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="37%" stop-color="#053955"/>
+      <stop offset="65%" stop-color="#031A2B"/>
       <stop offset="100%" stop-color="#0284C7"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="200" fill="url(#skyBg)"/>
-  <circle cx="767.3" cy="-195.0" r="2.2" fill="#E0F6FF" opacity="0.54">
-    <animate attributeName="cy" from="-195.0" to="220" dur="7.8s" begin="-3.7s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="767.3;799.2;767.3;735.4;767.3" dur="5.7s" begin="-3.7s" repeatCount="indefinite"/>
+
+  <rect width="1200" height="320" fill="url(#skyBg)"/>
+
+  <!-- wave layers, same visual language as capsule-render's waving header, hand drawn to merge seamlessly into the snow field below -->
+  <path d="M0,40 C200,90 400,10 600,50 C800,90 1000,20 1200,55 L1200,120 L0,120 Z" fill="#0EA5C4" opacity="0.55"/>
+  <path d="M0,60 C220,20 420,100 640,55 C860,15 1040,95 1200,60 L1200,120 L0,120 Z" fill="#053955" opacity="0.85"/>
+
+  <circle cx="388.6" cy="86.0" r="3.1" fill="#E0F6FF" opacity="0.75">
+    <animate attributeName="cy" from="86.0" to="340" dur="6.6s" begin="-6.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="388.6;412.7;388.6;364.5;388.6" dur="3.2s" begin="-6.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="506.3" cy="-194.0" r="2.0" fill="#E0F6FF" opacity="0.77">
-    <animate attributeName="cy" from="-194.0" to="220" dur="10.0s" begin="-13.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="506.3;526.3;506.3;486.3;506.3" dur="4.9s" begin="-13.6s" repeatCount="indefinite"/>
+  <circle cx="45.0" cy="97.3" r="1.7" fill="#E0F6FF" opacity="0.61">
+    <animate attributeName="cy" from="97.3" to="340" dur="6.7s" begin="-8.1s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="45.0;80.7;45.0;9.3;45.0" dur="3.4s" begin="-8.1s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="264.5" cy="-82.1" r="3.5" fill="#E0F6FF" opacity="0.58">
-    <animate attributeName="cy" from="-82.1" to="220" dur="6.1s" begin="-2.7s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="264.5;297.0;264.5;232.1;264.5" dur="4.0s" begin="-2.7s" repeatCount="indefinite"/>
+  <circle cx="752.9" cy="117.9" r="2.9" fill="#E0F6FF" opacity="0.64">
+    <animate attributeName="cy" from="117.9" to="340" dur="9.2s" begin="-0.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="752.9;769.1;752.9;736.8;752.9" dur="5.6s" begin="-0.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1148.7" cy="-132.7" r="1.7" fill="#E0F6FF" opacity="0.86">
-    <animate attributeName="cy" from="-132.7" to="220" dur="6.8s" begin="-2.1s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1148.7;1178.7;1148.7;1118.6;1148.7" dur="5.4s" begin="-2.1s" repeatCount="indefinite"/>
+  <circle cx="173.1" cy="84.7" r="2.3" fill="#E0F6FF" opacity="0.69">
+    <animate attributeName="cy" from="84.7" to="340" dur="12.5s" begin="-11.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="173.1;202.6;173.1;143.6;173.1" dur="4.9s" begin="-11.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="643.5" cy="-5.4" r="2.4" fill="#E0F6FF" opacity="0.79">
-    <animate attributeName="cy" from="-5.4" to="220" dur="10.4s" begin="-2.4s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="643.5;673.9;643.5;613.0;643.5" dur="5.6s" begin="-2.4s" repeatCount="indefinite"/>
+  <circle cx="657.3" cy="82.5" r="1.6" fill="#E0F6FF" opacity="0.79">
+    <animate attributeName="cy" from="82.5" to="340" dur="7.6s" begin="-4.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="657.3;683.0;657.3;631.6;657.3" dur="3.9s" begin="-4.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="845.5" cy="-190.8" r="2.1" fill="#E0F6FF" opacity="0.64">
-    <animate attributeName="cy" from="-190.8" to="220" dur="8.3s" begin="-12.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="845.5;866.3;845.5;824.7;845.5" dur="3.3s" begin="-12.9s" repeatCount="indefinite"/>
+  <circle cx="543.8" cy="92.0" r="3.5" fill="#E0F6FF" opacity="0.94">
+    <animate attributeName="cy" from="92.0" to="340" dur="11.6s" begin="-10.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="543.8;573.2;543.8;514.5;543.8" dur="4.6s" begin="-10.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="762.8" cy="-127.0" r="2.4" fill="#E0F6FF" opacity="0.80">
-    <animate attributeName="cy" from="-127.0" to="220" dur="7.7s" begin="-10.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="762.8;801.2;762.8;724.4;762.8" dur="4.9s" begin="-10.3s" repeatCount="indefinite"/>
+  <circle cx="875.3" cy="91.5" r="4.0" fill="#E0F6FF" opacity="0.74">
+    <animate attributeName="cy" from="91.5" to="340" dur="6.9s" begin="-8.1s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="875.3;909.3;875.3;841.4;875.3" dur="3.5s" begin="-8.1s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="205.4" cy="-54.2" r="1.9" fill="#E0F6FF" opacity="0.84">
-    <animate attributeName="cy" from="-54.2" to="220" dur="9.0s" begin="-0.1s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="205.4;236.4;205.4;174.4;205.4" dur="4.7s" begin="-0.1s" repeatCount="indefinite"/>
+  <circle cx="47.0" cy="106.7" r="3.4" fill="#E0F6FF" opacity="0.80">
+    <animate attributeName="cy" from="106.7" to="340" dur="10.6s" begin="-1.7s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="47.0;69.9;47.0;24.2;47.0" dur="5.1s" begin="-1.7s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1011.4" cy="-44.8" r="2.1" fill="#E0F6FF" opacity="0.97">
-    <animate attributeName="cy" from="-44.8" to="220" dur="6.3s" begin="-9.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1011.4;1033.1;1011.4;989.7;1011.4" dur="3.6s" begin="-9.6s" repeatCount="indefinite"/>
+  <circle cx="695.9" cy="98.2" r="3.6" fill="#E0F6FF" opacity="0.85">
+    <animate attributeName="cy" from="98.2" to="340" dur="13.6s" begin="-7.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="695.9;727.5;695.9;664.3;695.9" dur="3.2s" begin="-7.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1051.6" cy="-137.1" r="3.1" fill="#E0F6FF" opacity="0.62">
-    <animate attributeName="cy" from="-137.1" to="220" dur="9.2s" begin="-1.2s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1051.6;1078.1;1051.6;1025.2;1051.6" dur="3.8s" begin="-1.2s" repeatCount="indefinite"/>
+  <circle cx="776.6" cy="119.7" r="3.6" fill="#E0F6FF" opacity="0.73">
+    <animate attributeName="cy" from="119.7" to="340" dur="8.3s" begin="-8.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="776.6;808.3;776.6;744.8;776.6" dur="3.1s" begin="-8.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="673.6" cy="-147.5" r="3.0" fill="#E0F6FF" opacity="0.75">
-    <animate attributeName="cy" from="-147.5" to="220" dur="13.2s" begin="-8.4s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="673.6;694.1;673.6;653.2;673.6" dur="6.0s" begin="-8.4s" repeatCount="indefinite"/>
+  <circle cx="201.7" cy="84.7" r="1.6" fill="#E0F6FF" opacity="0.94">
+    <animate attributeName="cy" from="84.7" to="340" dur="12.1s" begin="-12.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="201.7;222.8;201.7;180.5;201.7" dur="4.2s" begin="-12.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="109.1" cy="-190.6" r="1.8" fill="#E0F6FF" opacity="0.69">
-    <animate attributeName="cy" from="-190.6" to="220" dur="11.0s" begin="-2.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="109.1;134.6;109.1;83.5;109.1" dur="3.2s" begin="-2.9s" repeatCount="indefinite"/>
+  <circle cx="96.7" cy="98.0" r="2.9" fill="#E0F6FF" opacity="0.71">
+    <animate attributeName="cy" from="98.0" to="340" dur="13.1s" begin="-2.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="96.7;133.3;96.7;60.1;96.7" dur="3.8s" begin="-2.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1195.3" cy="-94.2" r="3.9" fill="#E0F6FF" opacity="0.77">
-    <animate attributeName="cy" from="-94.2" to="220" dur="12.9s" begin="-13.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1195.3;1228.4;1195.3;1162.3;1195.3" dur="5.0s" begin="-13.8s" repeatCount="indefinite"/>
+  <circle cx="430.5" cy="115.4" r="3.9" fill="#E0F6FF" opacity="0.74">
+    <animate attributeName="cy" from="115.4" to="340" dur="7.2s" begin="-11.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="430.5;451.3;430.5;409.7;430.5" dur="3.7s" begin="-11.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="320.2" cy="-71.8" r="1.8" fill="#E0F6FF" opacity="0.63">
-    <animate attributeName="cy" from="-71.8" to="220" dur="9.5s" begin="-7.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="320.2;359.0;320.2;281.3;320.2" dur="5.6s" begin="-7.6s" repeatCount="indefinite"/>
+  <circle cx="706.9" cy="90.5" r="1.5" fill="#E0F6FF" opacity="0.85">
+    <animate attributeName="cy" from="90.5" to="340" dur="9.4s" begin="-8.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="706.9;736.1;706.9;677.8;706.9" dur="5.9s" begin="-8.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="600.7" cy="-164.3" r="3.8" fill="#E0F6FF" opacity="0.58">
-    <animate attributeName="cy" from="-164.3" to="220" dur="13.0s" begin="-9.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="600.7;631.7;600.7;569.7;600.7" dur="4.8s" begin="-9.8s" repeatCount="indefinite"/>
+  <circle cx="618.6" cy="104.7" r="3.2" fill="#E0F6FF" opacity="0.90">
+    <animate attributeName="cy" from="104.7" to="340" dur="6.4s" begin="-1.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="618.6;653.1;618.6;584.1;618.6" dur="5.6s" begin="-1.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="915.0" cy="-92.1" r="3.4" fill="#E0F6FF" opacity="0.96">
-    <animate attributeName="cy" from="-92.1" to="220" dur="10.2s" begin="-14.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="915.0;938.1;915.0;891.9;915.0" dur="3.1s" begin="-14.0s" repeatCount="indefinite"/>
+  <circle cx="470.9" cy="96.0" r="1.8" fill="#E0F6FF" opacity="0.58">
+    <animate attributeName="cy" from="96.0" to="340" dur="11.1s" begin="-13.1s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="470.9;487.5;470.9;454.2;470.9" dur="3.6s" begin="-13.1s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1054.5" cy="-33.7" r="2.3" fill="#E0F6FF" opacity="0.74">
-    <animate attributeName="cy" from="-33.7" to="220" dur="6.5s" begin="-1.7s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1054.5;1093.1;1054.5;1015.8;1054.5" dur="3.3s" begin="-1.7s" repeatCount="indefinite"/>
+  <circle cx="408.1" cy="82.1" r="1.5" fill="#E0F6FF" opacity="0.94">
+    <animate attributeName="cy" from="82.1" to="340" dur="7.2s" begin="-12.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="408.1;432.2;408.1;384.0;408.1" dur="3.1s" begin="-12.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="83.1" cy="-47.9" r="3.4" fill="#E0F6FF" opacity="0.94">
-    <animate attributeName="cy" from="-47.9" to="220" dur="7.0s" begin="-7.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="83.1;111.8;83.1;54.3;83.1" dur="3.8s" begin="-7.3s" repeatCount="indefinite"/>
+  <circle cx="736.9" cy="85.9" r="2.1" fill="#E0F6FF" opacity="1.00">
+    <animate attributeName="cy" from="85.9" to="340" dur="8.8s" begin="-8.9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="736.9;755.0;736.9;718.8;736.9" dur="5.5s" begin="-8.9s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="507.8" cy="-157.6" r="2.8" fill="#E0F6FF" opacity="0.82">
-    <animate attributeName="cy" from="-157.6" to="220" dur="11.8s" begin="-11.2s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="507.8;530.6;507.8;485.0;507.8" dur="6.0s" begin="-11.2s" repeatCount="indefinite"/>
+  <circle cx="559.2" cy="99.4" r="1.7" fill="#E0F6FF" opacity="0.58">
+    <animate attributeName="cy" from="99.4" to="340" dur="6.8s" begin="-9.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="559.2;580.8;559.2;537.6;559.2" dur="5.5s" begin="-9.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="525.7" cy="-96.5" r="1.8" fill="#E0F6FF" opacity="0.61">
-    <animate attributeName="cy" from="-96.5" to="220" dur="7.8s" begin="-9.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="525.7;555.4;525.7;496.0;525.7" dur="3.7s" begin="-9.3s" repeatCount="indefinite"/>
+  <circle cx="27.7" cy="118.0" r="2.8" fill="#E0F6FF" opacity="0.99">
+    <animate attributeName="cy" from="118.0" to="340" dur="7.2s" begin="-6.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="27.7;43.4;27.7;12.0;27.7" dur="4.6s" begin="-6.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="85.2" cy="-73.8" r="2.1" fill="#E0F6FF" opacity="0.83">
-    <animate attributeName="cy" from="-73.8" to="220" dur="13.2s" begin="-2.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="85.2;102.0;85.2;68.4;85.2" dur="3.7s" begin="-2.0s" repeatCount="indefinite"/>
+  <circle cx="1036.0" cy="107.8" r="2.2" fill="#E0F6FF" opacity="0.89">
+    <animate attributeName="cy" from="107.8" to="340" dur="8.9s" begin="-11.7s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1036.0;1070.3;1036.0;1001.7;1036.0" dur="4.6s" begin="-11.7s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="257.1" cy="-173.5" r="3.8" fill="#E0F6FF" opacity="0.60">
-    <animate attributeName="cy" from="-173.5" to="220" dur="10.6s" begin="-7.4s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="257.1;291.7;257.1;222.5;257.1" dur="5.4s" begin="-7.4s" repeatCount="indefinite"/>
+  <circle cx="395.6" cy="88.9" r="3.5" fill="#E0F6FF" opacity="0.87">
+    <animate attributeName="cy" from="88.9" to="340" dur="13.9s" begin="-2.1s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="395.6;430.7;395.6;360.4;395.6" dur="5.5s" begin="-2.1s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="116.3" cy="-113.8" r="2.6" fill="#E0F6FF" opacity="0.55">
-    <animate attributeName="cy" from="-113.8" to="220" dur="9.7s" begin="-3.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="116.3;148.2;116.3;84.5;116.3" dur="6.0s" begin="-3.8s" repeatCount="indefinite"/>
+  <circle cx="272.1" cy="100.7" r="2.4" fill="#E0F6FF" opacity="0.85">
+    <animate attributeName="cy" from="100.7" to="340" dur="6.2s" begin="-13.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="272.1;294.1;272.1;250.1;272.1" dur="3.8s" begin="-13.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="483.1" cy="-132.1" r="3.7" fill="#E0F6FF" opacity="0.64">
-    <animate attributeName="cy" from="-132.1" to="220" dur="8.0s" begin="-11.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="483.1;509.4;483.1;456.9;483.1" dur="4.3s" begin="-11.3s" repeatCount="indefinite"/>
+  <circle cx="1147.8" cy="97.9" r="3.8" fill="#E0F6FF" opacity="0.61">
+    <animate attributeName="cy" from="97.9" to="340" dur="13.9s" begin="-0.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1147.8;1171.9;1147.8;1123.7;1147.8" dur="3.7s" begin="-0.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="299.8" cy="-15.3" r="2.6" fill="#E0F6FF" opacity="0.92">
-    <animate attributeName="cy" from="-15.3" to="220" dur="12.9s" begin="-6.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="299.8;316.0;299.8;283.5;299.8" dur="6.0s" begin="-6.3s" repeatCount="indefinite"/>
+  <circle cx="236.0" cy="88.2" r="3.1" fill="#E0F6FF" opacity="0.90">
+    <animate attributeName="cy" from="88.2" to="340" dur="13.2s" begin="-2.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="236.0;263.0;236.0;209.1;236.0" dur="5.0s" begin="-2.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1162.8" cy="-14.7" r="3.6" fill="#E0F6FF" opacity="0.53">
-    <animate attributeName="cy" from="-14.7" to="220" dur="7.3s" begin="-7.2s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1162.8;1183.1;1162.8;1142.5;1162.8" dur="4.2s" begin="-7.2s" repeatCount="indefinite"/>
+  <circle cx="101.7" cy="106.4" r="3.8" fill="#E0F6FF" opacity="0.89">
+    <animate attributeName="cy" from="106.4" to="340" dur="12.3s" begin="-3.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="101.7;128.7;101.7;74.8;101.7" dur="3.5s" begin="-3.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="454.8" cy="-2.9" r="2.2" fill="#E0F6FF" opacity="1.00">
-    <animate attributeName="cy" from="-2.9" to="220" dur="12.3s" begin="-7.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="454.8;480.3;454.8;429.2;454.8" dur="5.9s" begin="-7.6s" repeatCount="indefinite"/>
+  <circle cx="399.0" cy="112.0" r="3.9" fill="#E0F6FF" opacity="0.59">
+    <animate attributeName="cy" from="112.0" to="340" dur="9.2s" begin="-8.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="399.0;437.7;399.0;360.4;399.0" dur="5.2s" begin="-8.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="666.9" cy="-56.3" r="1.9" fill="#E0F6FF" opacity="0.87">
-    <animate attributeName="cy" from="-56.3" to="220" dur="8.4s" begin="-0.4s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="666.9;696.4;666.9;637.4;666.9" dur="4.6s" begin="-0.4s" repeatCount="indefinite"/>
+  <circle cx="152.4" cy="86.0" r="3.8" fill="#E0F6FF" opacity="0.83">
+    <animate attributeName="cy" from="86.0" to="340" dur="12.5s" begin="-12.0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="152.4;188.1;152.4;116.8;152.4" dur="5.9s" begin="-12.0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="68.6" cy="-83.2" r="2.8" fill="#E0F6FF" opacity="0.59">
-    <animate attributeName="cy" from="-83.2" to="220" dur="12.8s" begin="-11.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="68.6;107.6;68.6;29.6;68.6" dur="3.2s" begin="-11.8s" repeatCount="indefinite"/>
+  <circle cx="420.5" cy="101.9" r="1.8" fill="#E0F6FF" opacity="0.97">
+    <animate attributeName="cy" from="101.9" to="340" dur="6.1s" begin="-0.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="420.5;451.7;420.5;389.2;420.5" dur="4.6s" begin="-0.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="714.0" cy="-65.0" r="2.1" fill="#E0F6FF" opacity="0.81">
-    <animate attributeName="cy" from="-65.0" to="220" dur="7.0s" begin="-1.5s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="714.0;735.2;714.0;692.9;714.0" dur="4.8s" begin="-1.5s" repeatCount="indefinite"/>
+  <circle cx="520.6" cy="114.9" r="3.6" fill="#E0F6FF" opacity="0.79">
+    <animate attributeName="cy" from="114.9" to="340" dur="7.7s" begin="-10.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="520.6;542.9;520.6;498.2;520.6" dur="3.7s" begin="-10.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="503.1" cy="-83.3" r="2.8" fill="#E0F6FF" opacity="0.70">
-    <animate attributeName="cy" from="-83.3" to="220" dur="13.5s" begin="-11.1s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="503.1;536.0;503.1;470.2;503.1" dur="3.7s" begin="-11.1s" repeatCount="indefinite"/>
+  <circle cx="311.2" cy="96.8" r="1.8" fill="#E0F6FF" opacity="0.95">
+    <animate attributeName="cy" from="96.8" to="340" dur="13.3s" begin="-9.0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="311.2;337.7;311.2;284.8;311.2" dur="4.8s" begin="-9.0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="806.0" cy="-140.0" r="2.3" fill="#E0F6FF" opacity="1.00">
-    <animate attributeName="cy" from="-140.0" to="220" dur="12.0s" begin="-13.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="806.0;832.5;806.0;779.6;806.0" dur="6.0s" begin="-13.0s" repeatCount="indefinite"/>
+  <circle cx="504.8" cy="116.7" r="2.8" fill="#E0F6FF" opacity="0.59">
+    <animate attributeName="cy" from="116.7" to="340" dur="10.3s" begin="-6.7s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="504.8;520.2;504.8;489.3;504.8" dur="4.3s" begin="-6.7s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="87.9" cy="-157.4" r="2.2" fill="#E0F6FF" opacity="0.58">
-    <animate attributeName="cy" from="-157.4" to="220" dur="13.5s" begin="-1.7s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="87.9;124.9;87.9;50.9;87.9" dur="4.1s" begin="-1.7s" repeatCount="indefinite"/>
+  <circle cx="4.7" cy="112.0" r="1.9" fill="#E0F6FF" opacity="0.76">
+    <animate attributeName="cy" from="112.0" to="340" dur="9.8s" begin="-3.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="4.7;33.6;4.7;-24.2;4.7" dur="4.0s" begin="-3.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1000.5" cy="-59.3" r="3.0" fill="#E0F6FF" opacity="0.65">
-    <animate attributeName="cy" from="-59.3" to="220" dur="13.9s" begin="-4.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1000.5;1015.7;1000.5;985.3;1000.5" dur="5.5s" begin="-4.8s" repeatCount="indefinite"/>
+  <circle cx="666.5" cy="111.4" r="1.8" fill="#E0F6FF" opacity="0.75">
+    <animate attributeName="cy" from="111.4" to="340" dur="10.5s" begin="-10.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="666.5;688.5;666.5;644.6;666.5" dur="5.3s" begin="-10.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="796.1" cy="-12.2" r="1.8" fill="#E0F6FF" opacity="0.80">
-    <animate attributeName="cy" from="-12.2" to="220" dur="6.9s" begin="-12.5s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="796.1;824.9;796.1;767.2;796.1" dur="3.8s" begin="-12.5s" repeatCount="indefinite"/>
+  <circle cx="674.1" cy="110.4" r="3.8" fill="#E0F6FF" opacity="0.85">
+    <animate attributeName="cy" from="110.4" to="340" dur="9.5s" begin="-5.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="674.1;701.7;674.1;646.4;674.1" dur="4.5s" begin="-5.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="861.1" cy="-159.3" r="3.1" fill="#E0F6FF" opacity="0.55">
-    <animate attributeName="cy" from="-159.3" to="220" dur="8.1s" begin="-7.2s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="861.1;898.8;861.1;823.5;861.1" dur="5.5s" begin="-7.2s" repeatCount="indefinite"/>
+  <circle cx="542.8" cy="101.3" r="2.7" fill="#E0F6FF" opacity="0.63">
+    <animate attributeName="cy" from="101.3" to="340" dur="13.5s" begin="-4.2s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="542.8;579.7;542.8;505.9;542.8" dur="5.8s" begin="-4.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="508.3" cy="-144.7" r="1.5" fill="#E0F6FF" opacity="0.78">
-    <animate attributeName="cy" from="-144.7" to="220" dur="12.2s" begin="-5.1s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="508.3;529.8;508.3;486.7;508.3" dur="5.2s" begin="-5.1s" repeatCount="indefinite"/>
+  <circle cx="671.4" cy="117.7" r="3.6" fill="#E0F6FF" opacity="0.62">
+    <animate attributeName="cy" from="117.7" to="340" dur="7.1s" begin="-12.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="671.4;697.5;671.4;645.4;671.4" dur="3.2s" begin="-12.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="513.2" cy="-198.1" r="1.7" fill="#E0F6FF" opacity="0.79">
-    <animate attributeName="cy" from="-198.1" to="220" dur="13.1s" begin="-1.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="513.2;541.9;513.2;484.6;513.2" dur="5.5s" begin="-1.3s" repeatCount="indefinite"/>
+  <circle cx="87.7" cy="106.8" r="3.5" fill="#E0F6FF" opacity="0.57">
+    <animate attributeName="cy" from="106.8" to="340" dur="13.2s" begin="-11.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="87.7;120.6;87.7;54.8;87.7" dur="5.0s" begin="-11.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="177.7" cy="-174.5" r="2.3" fill="#E0F6FF" opacity="0.61">
-    <animate attributeName="cy" from="-174.5" to="220" dur="13.2s" begin="-2.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="177.7;214.2;177.7;141.2;177.7" dur="5.7s" begin="-2.9s" repeatCount="indefinite"/>
+  <circle cx="1059.4" cy="118.7" r="2.0" fill="#E0F6FF" opacity="0.92">
+    <animate attributeName="cy" from="118.7" to="340" dur="13.6s" begin="-8.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1059.4;1086.6;1059.4;1032.2;1059.4" dur="6.0s" begin="-8.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="299.4" cy="-179.4" r="3.5" fill="#E0F6FF" opacity="0.96">
-    <animate attributeName="cy" from="-179.4" to="220" dur="13.1s" begin="-8.3s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="299.4;330.0;299.4;268.9;299.4" dur="3.5s" begin="-8.3s" repeatCount="indefinite"/>
+  <circle cx="193.8" cy="97.3" r="2.8" fill="#E0F6FF" opacity="0.51">
+    <animate attributeName="cy" from="97.3" to="340" dur="8.7s" begin="-11.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="193.8;216.7;193.8;170.8;193.8" dur="5.2s" begin="-11.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1037.5" cy="-4.8" r="3.5" fill="#E0F6FF" opacity="0.97">
-    <animate attributeName="cy" from="-4.8" to="220" dur="13.1s" begin="-13.7s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1037.5;1070.9;1037.5;1004.1;1037.5" dur="4.0s" begin="-13.7s" repeatCount="indefinite"/>
+  <circle cx="664.9" cy="97.6" r="1.5" fill="#E0F6FF" opacity="0.99">
+    <animate attributeName="cy" from="97.6" to="340" dur="8.7s" begin="-5.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="664.9;692.7;664.9;637.1;664.9" dur="3.2s" begin="-5.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="962.7" cy="-27.2" r="3.5" fill="#E0F6FF" opacity="0.93">
-    <animate attributeName="cy" from="-27.2" to="220" dur="8.1s" begin="-3.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="962.7;980.4;962.7;945.0;962.7" dur="5.6s" begin="-3.0s" repeatCount="indefinite"/>
+  <circle cx="946.0" cy="118.9" r="1.8" fill="#E0F6FF" opacity="0.56">
+    <animate attributeName="cy" from="118.9" to="340" dur="8.1s" begin="-13.4s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="946.0;980.5;946.0;911.6;946.0" dur="3.8s" begin="-13.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="266.9" cy="-36.7" r="2.7" fill="#E0F6FF" opacity="0.60">
-    <animate attributeName="cy" from="-36.7" to="220" dur="8.4s" begin="-2.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="266.9;287.6;266.9;246.2;266.9" dur="3.1s" begin="-2.9s" repeatCount="indefinite"/>
+  <circle cx="506.7" cy="116.5" r="3.5" fill="#E0F6FF" opacity="0.85">
+    <animate attributeName="cy" from="116.5" to="340" dur="8.1s" begin="-11.9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="506.7;544.7;506.7;468.7;506.7" dur="4.7s" begin="-11.9s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="393.9" cy="-27.1" r="3.9" fill="#E0F6FF" opacity="0.77">
-    <animate attributeName="cy" from="-27.1" to="220" dur="8.2s" begin="-5.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="393.9;418.9;393.9;368.9;393.9" dur="5.9s" begin="-5.0s" repeatCount="indefinite"/>
+  <circle cx="107.4" cy="82.3" r="3.2" fill="#E0F6FF" opacity="0.90">
+    <animate attributeName="cy" from="82.3" to="340" dur="9.4s" begin="-13.0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="107.4;145.8;107.4;68.9;107.4" dur="4.9s" begin="-13.0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1127.1" cy="-176.9" r="3.9" fill="#E0F6FF" opacity="0.72">
-    <animate attributeName="cy" from="-176.9" to="220" dur="7.4s" begin="-0.5s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="1127.1;1148.7;1127.1;1105.4;1127.1" dur="3.3s" begin="-0.5s" repeatCount="indefinite"/>
+  <circle cx="100.5" cy="114.2" r="1.7" fill="#E0F6FF" opacity="0.96">
+    <animate attributeName="cy" from="114.2" to="340" dur="12.9s" begin="-7.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="100.5;124.0;100.5;77.0;100.5" dur="4.7s" begin="-7.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="874.3" cy="-137.3" r="3.0" fill="#E0F6FF" opacity="0.85">
-    <animate attributeName="cy" from="-137.3" to="220" dur="10.1s" begin="-8.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="874.3;903.7;874.3;844.8;874.3" dur="3.8s" begin="-8.6s" repeatCount="indefinite"/>
+  <circle cx="321.4" cy="85.2" r="2.8" fill="#E0F6FF" opacity="0.60">
+    <animate attributeName="cy" from="85.2" to="340" dur="7.9s" begin="-12.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="321.4;340.5;321.4;302.4;321.4" dur="3.2s" begin="-12.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="2.0" cy="-14.9" r="2.8" fill="#E0F6FF" opacity="0.53">
-    <animate attributeName="cy" from="-14.9" to="220" dur="11.8s" begin="-3.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="2.0;33.8;2.0;-29.7;2.0" dur="4.1s" begin="-3.6s" repeatCount="indefinite"/>
+  <circle cx="374.4" cy="92.2" r="3.4" fill="#E0F6FF" opacity="0.51">
+    <animate attributeName="cy" from="92.2" to="340" dur="8.3s" begin="-7.0s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="374.4;393.8;374.4;354.9;374.4" dur="4.0s" begin="-7.0s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="797.1" cy="-134.0" r="2.3" fill="#E0F6FF" opacity="0.70">
-    <animate attributeName="cy" from="-134.0" to="220" dur="12.8s" begin="-3.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="797.1;819.6;797.1;774.6;797.1" dur="3.9s" begin="-3.9s" repeatCount="indefinite"/>
+  <circle cx="300.5" cy="80.6" r="3.3" fill="#E0F6FF" opacity="0.55">
+    <animate attributeName="cy" from="80.6" to="340" dur="10.4s" begin="-11.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="300.5;327.4;300.5;273.7;300.5" dur="5.8s" begin="-11.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="482.9" cy="-140.9" r="1.8" fill="#E0F6FF" opacity="0.81">
-    <animate attributeName="cy" from="-140.9" to="220" dur="9.4s" begin="-0.8s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="482.9;514.8;482.9;450.9;482.9" dur="5.7s" begin="-0.8s" repeatCount="indefinite"/>
+  <circle cx="982.7" cy="97.3" r="2.7" fill="#E0F6FF" opacity="0.99">
+    <animate attributeName="cy" from="97.3" to="340" dur="12.7s" begin="-8.5s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="982.7;1010.4;982.7;955.0;982.7" dur="5.1s" begin="-8.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="361.1" cy="-90.4" r="1.5" fill="#E0F6FF" opacity="0.73">
-    <animate attributeName="cy" from="-90.4" to="220" dur="8.3s" begin="-8.0s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="361.1;390.6;361.1;331.6;361.1" dur="5.0s" begin="-8.0s" repeatCount="indefinite"/>
+  <circle cx="411.2" cy="113.3" r="3.3" fill="#E0F6FF" opacity="0.56">
+    <animate attributeName="cy" from="113.3" to="340" dur="11.1s" begin="-8.3s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="411.2;434.9;411.2;387.6;411.2" dur="3.2s" begin="-8.3s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="530.6" cy="-157.3" r="2.7" fill="#E0F6FF" opacity="0.76">
-    <animate attributeName="cy" from="-157.3" to="220" dur="13.2s" begin="-2.9s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="530.6;549.8;530.6;511.3;530.6" dur="3.3s" begin="-2.9s" repeatCount="indefinite"/>
+  <circle cx="84.9" cy="109.6" r="2.1" fill="#E0F6FF" opacity="0.84">
+    <animate attributeName="cy" from="109.6" to="340" dur="7.3s" begin="-12.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="84.9;120.9;84.9;48.8;84.9" dur="5.6s" begin="-12.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="759.5" cy="-133.0" r="3.5" fill="#E0F6FF" opacity="0.51">
-    <animate attributeName="cy" from="-133.0" to="220" dur="12.0s" begin="-4.6s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="759.5;780.1;759.5;738.9;759.5" dur="3.6s" begin="-4.6s" repeatCount="indefinite"/>
+  <circle cx="338.3" cy="89.7" r="2.2" fill="#E0F6FF" opacity="0.98">
+    <animate attributeName="cy" from="89.7" to="340" dur="9.7s" begin="-11.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="338.3;364.5;338.3;312.2;338.3" dur="3.8s" begin="-11.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="293.8" cy="-105.0" r="3.6" fill="#E0F6FF" opacity="0.85">
-    <animate attributeName="cy" from="-105.0" to="220" dur="6.6s" begin="-8.2s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="293.8;324.6;293.8;263.1;293.8" dur="3.6s" begin="-8.2s" repeatCount="indefinite"/>
+  <circle cx="1167.1" cy="101.9" r="2.1" fill="#E0F6FF" opacity="0.69">
+    <animate attributeName="cy" from="101.9" to="340" dur="13.7s" begin="-9.7s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="1167.1;1191.1;1167.1;1143.2;1167.1" dur="3.0s" begin="-9.7s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="593.3" cy="-151.2" r="3.1" fill="#E0F6FF" opacity="0.71">
-    <animate attributeName="cy" from="-151.2" to="220" dur="6.0s" begin="-3.5s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="593.3;627.5;593.3;559.0;593.3" dur="3.3s" begin="-3.5s" repeatCount="indefinite"/>
+  <circle cx="569.6" cy="100.1" r="2.0" fill="#E0F6FF" opacity="0.70">
+    <animate attributeName="cy" from="100.1" to="340" dur="10.0s" begin="-13.9s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="569.6;591.2;569.6;548.0;569.6" dur="3.3s" begin="-13.9s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="211.1" cy="-8.4" r="2.8" fill="#E0F6FF" opacity="0.90">
-    <animate attributeName="cy" from="-8.4" to="220" dur="6.4s" begin="-10.5s" repeatCount="indefinite"/>
-    <animate attributeName="cx" values="211.1;247.3;211.1;174.9;211.1" dur="4.4s" begin="-10.5s" repeatCount="indefinite"/>
+  <circle cx="50.0" cy="80.9" r="2.3" fill="#E0F6FF" opacity="0.83">
+    <animate attributeName="cy" from="80.9" to="340" dur="7.9s" begin="-5.8s" repeatCount="indefinite"/>
+    <animate attributeName="cx" values="50.0;78.2;50.0;21.8;50.0" dur="5.3s" begin="-5.8s" repeatCount="indefinite"/>
   </circle>
 </svg>
