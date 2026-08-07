@@ -1,6 +1,4 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00C2FF&height=120&section=header" alt="header"/> 
-
-<img width=100% src="./assets/snowfall.svg" alt="snowfall"/>
+<img width=100% src="./assets/snowfall.svg" alt="header"/>
 
 <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=00C2FF&width=435&lines=Hello%2C+it's+Shourya+Agrawal;Full-Stack+%2F+AI+Developer" alt="Shourya Agrawal"/>
@@ -69,6 +67,9 @@
     </a>
     <a href="https://shouryaagrawal.vercel.app">
         <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="20"/>
+    </a>
+    <a href="mailto:shouryaagrawal2806@gmail.com">
+        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="20"/>
     </a>
 </div>
 
